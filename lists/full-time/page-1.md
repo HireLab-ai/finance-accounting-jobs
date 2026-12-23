@@ -10,13 +10,11 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Veracross | Solutions Engineer &#40;Finance&#41; | Remote, Miami, QLD, AU | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/DD65521BB9>) |
 | BCE Holding | Verification Auditor | Torrington, CT, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F5D93A1A43>) |
 | Attentive Care | Accounting Specialist | Albany, NY, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/D902015F7F>) |
-| Weekday AI | Treasury Professional | Mumbai, MH, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/6ABC42ADC2>) |
 | Zoomo | Finance Manager | C&#46; de Joaquín María López, 59, Chamberí,, Madrid, Comunidad de, ES | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/A490D5D5E6>) |
 | Mellon Group of Companies | Digital Customer Monitoring &amp; Servicing Officer / Banking Sector | Nea Ionia, Attica, GR | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/878A86A26C>) |
 | WaterAid | Management Accountant | London, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/F39B7D65F6>) |
 | D2B | Senior Credit Analyst - Australian Mortgage &amp; Finance Broking | Remote, Metro Manila, PH | remote | 2026-12-22 | [Apply](<https://apply.workable.com/j/CB4B014C6D>) |
 | AlphaX | Tax Accountant | Paramus, NJ, US | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/9AAB69019C>) |
-| Weekday AI | Financial Planning and Analysis | Pune, MH, IN | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/E8F59A8E8A>) |
 | Infopro Digital Services Limited | Financial Journalist | London, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/EAA802E993>) |
 | Adservio Luxembourg | Consultant - Technical Tester, Treasury Systems | Luxembourg, LU | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/7AC2AEC060>) |
 | The Children's Investment Fund Foundation | Manager, Development Finance | London, England, GB | onsite | 2026-12-22 | [Apply](<https://apply.workable.com/j/99D3603356>) |
@@ -40,14 +38,12 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Blue United Sourcing | Senior Accountant &#40;Controller&#41; | Columbus, OH, US; Delaware, OH, US; Lewis Center, OH, US; New Albany, OH, US; Sunbury, OH, US; Westerville, OH, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/C1B5C0FB5E>) |
 | Vitae Health Systems | Staff Accountant | Park Ridge, IL, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/E7F3041DE3>) |
 | Gunnebo Entrance Control | Financial Controller | Duncan, SC, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/00CC954F77>) |
-| Weekday AI | Head of Accounts &amp; Finance &#40;CA&#41; | Surat, GJ, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/B4DA67FD58>) |
 | Yowei Therapeutics | Manager, Finance | Menlo Park, CA, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/04BAFB3FB7>) |
 | KSM | Βοηθός Λογιστή &#40;Assistant Accountant&#41; | Athens, Attica, GR | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/0C7E77D9C2>) |
 | The Symicor Group | Sr&#46; Commercial Banking Partner - To 93K - Lake In Hills, IL - Job 3878-147001 | Lake in the Hills, IL, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/575430696D>) |
 | Hamilton Insurance Group | Senior Underwriter, Excess Casualty | Richmond, VA, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/0C4AAC73F2>) |
 | Ooak | Head of Finance | Paris, Île-de-France, FR | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/B96DADD08B>) |
 | Velsera | Revenue Accounting Specialist | Remote, US | remote | 2026-12-21 | [Apply](<https://apply.workable.com/j/80C61330E1>) |
-| Civica | Junior Group Accountant | Vadodara, GJ, IN | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/3E38918D7E>) |
 | Enfinity Global | Head of Accounting, Global | Miami Beach, FL, US; Miami, FL, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/6996D95A9A>) |
 | Tatu City | Investment Associate | Tatu City, Kiambu County, KE | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/833AD39C88>) |
 | Plum Fintech | Accounting &amp; Reporting Analyst | Athens, Attica, GR; Nicosia, CY | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/B3847FDF7D>) |
@@ -90,7 +86,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | ALUMIL | Internal Auditor | Thessaloniki, Central Macedonia, GR | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/FA14B117BC>) |
 | Tetra Maritime | Corporate Finance Digitalization Analyst | Apapa, LA, NG | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/AD0784B392>) |
 | Enclave Real Estate | Investment Consultant - Real Estate | Dubai, AE | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/8B4843292E>) |
-| Botsync | Finance &amp; Accounting Executive | Bengaluru, KA, IN | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/6C1650D43A>) |
 | Grayce | Graduate Finance Analyst | Liverpool, England, GB; Manchester, England, GB | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/24C48B287A>) |
 | ARVO | Nonprofit Bookkeeper | Remote, ZA | remote | 2026-12-18 | [Apply](<https://apply.workable.com/j/6E91708924>) |
 | ARVO | Nonprofit Financial Strategist | Remote, US | remote | 2026-12-18 | [Apply](<https://apply.workable.com/j/959423043B>) |
@@ -124,7 +119,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | WealthBridge Financial Group | Financial Advisor Non-Captive - 50K Min FYC History | Atlantic City, NJ, US; Florham Park, NJ, US; Hackettstown, NJ, US; Hoboken, NJ, US; Morristown, NJ, US; Red Bank, NJ, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/F29D966ADB>) |
 | WealthBridge Financial Group | Entry-Level Financial Advisor: Start your Career With Us | Babylon, NY, US; Garden City, NY, US; Hauppauge, NY, US; Hicksville, NY, US; Melville, NY, US; West Sayville, NY, US | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/F5362C6CF4>) |
 | Old Mill | Chartered Financial Planner | Chippenham, England, GB; Exeter, England, GB; Wells, England, GB; Yeovil, England, GB | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/0127AA1755>) |
-| Interpath Advisory | Accounting Manager | Gurugram, HR, IN | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/0D27462315>) |
 | Ellaktor | Senior Financial Controller | Athens, Attica, GR | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/D4304ECB9D>) |
 | ARVO | Financial Administrator / Junior Accountant | Cape Town, Western Cape, ZA | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/9D6A626F78>) |
 | Street Child | Finance Assistant | Bunia, Ituri, CD | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/E93D66999D>) |
@@ -150,7 +144,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Kiella Homebuilders | Staff Accountant | Temple, TX, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/0A0F7B4EFD>) |
 | Kaufman Rossin | Tax Financial Services Senior | Brooklyn, NY, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/D711BBC611>) |
 | mcl finance | Senior Management Accountant | London, England, GB | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/5F08F861DF>) |
-| UWorld, LLC | Staff Accountant - US Accounting | Hyderabad, Telangana, IN | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/8A6A7017EC>) |
 | Jirav | Finance Engineer &#40;Accounting, FP&amp;A &amp; AI&#41; | Remote, US | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/61B1804FAB>) |
 | RWinvest | Property Investment Consultant | London, England, GB | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/369E24572C>) |
 | Inspired Thinking Group &#40;ITG&#41; | Accountant | Birmingham, England, GB | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/7A42B8BC72>) |
@@ -160,7 +153,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Sleek | Senior Australian Accounting Manager - Business Services &amp; Tax &#40;Remote&#41; | Remote, IN | remote | 2026-12-16 | [Apply](<https://apply.workable.com/j/C3CB33A99B>) |
 | Rotana Hotels | Night Auditor | Baghdad, Baghdad Governorate, IQ | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/A66D83CFE0>) |
 | Rotana Hotels | Chief Accountant | Baghdad, Baghdad Governorate, IQ | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/671AE28B49>) |
-| Mitti Labs | Assistant Manager - Finance &amp; Accounts | Bengaluru, KA, IN | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/4FDC4B6A0D>) |
 | Sleek | Senior Accounting Manager - Business Services &amp; Tax | Sydney, NSW, AU | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/0B5E63D9EC>) |
 | Sleek | Senior Tax Accountant | Sydney, NSW, AU | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/826AC9AFE1>) |
 | Fuku | Group Finance Executive | Singapore, SG | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/EFEA9DD390>) |
@@ -187,7 +179,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Qiddiya Investment Company | Assistant Manager - Investment Management - 50011465 | Riyadh, Riyadh Province, SA | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/A3E20C8CF2>) |
 | 99brightminds | Senior QA Automation Engineer &#40;Banking &amp; Financial Services&#41; | Riyadh, Riyadh Province, SA | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/65DFD00556>) |
 | Proactive Talent Solutions | Assistant Accountant | Port Louis, Port Louis District, MU | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/BA9771AC77>) |
-| Marcura | Senior Accountant | Mumbai, MH, IN | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/EF7F962290>) |
 | Interpath Advisory | Senior accountant | Algiers, Algiers Province, DZ | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/DACEDEEB87>) |
 | Interpath Advisory | IFS Finance Systems &amp; Reporting Specialist | Algiers, Algiers Province, DZ | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/CB914BFB68>) |
 | Ali Professional | Finance &amp; Project Controlling Manager | Curnasco, Lombardia, IT | onsite | 2026-12-15 | [Apply](<https://apply.workable.com/j/6DA1EC7E09>) |
@@ -206,3 +197,12 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Aretum | Financial and Budget Analyst | McLean, VA, US | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/05EFFCDF2A>) |
 | Pharmathen | Tax Manager | Marousi, Attica, GR | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/88B741A373>) |
 | ActionAid Hellas | Senior Finance Manager | Cholargos, Attica, GR | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/35E0674F5E>) |
+| Heraklion International Airport | Accounting &amp; Tax Director | Heraklion, Crete, GR | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/5C7FDA85F3>) |
+| On-Hire | Accountant - Portuguese Speaker | 10th of Ramadan City, Al-Sharqia Governorate, EG | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/B999DF6D1A>) |
+| Zimina Consulting | French Speaking Accountant | Remote, Lisbon, PT | remote | 2026-12-14 | [Apply](<https://apply.workable.com/j/908D0E4235>) |
+| Secure IQ Services | CPA Tax Accountant &#124; Take Over an Established Client Portfolio | Gold Coast, QLD, AU; Southport, QLD, AU | onsite | 2026-12-14 | [Apply](<https://apply.workable.com/j/03BEFB3F84>) |
+| Zain Cash Jordan | Accounting Specialist | Amman, Amman Governorate, JO | onsite | 2026-12-13 | [Apply](<https://apply.workable.com/j/981FA34371>) |
+| Octal Philippines Inc&#46; | Accounting Assistant &#40;Quezon City&#41; | Quezon City, Metro Manila, PH | onsite | 2026-12-12 | [Apply](<https://apply.workable.com/j/E85078ED1D>) |
+| Octal Philippines Inc&#46; | Accounting Assistant | Quezon City, Metro Manila, PH | onsite | 2026-12-12 | [Apply](<https://apply.workable.com/j/10211CC60E>) |
+| Asseti | Financial Accountant | Surry Hills, NSW, AU | onsite | 2026-12-12 | [Apply](<https://apply.workable.com/j/486735CB58>) |
+| Millennium Hotels and Resorts | Night Auditor | Sunnyvale, CA, US | onsite | 2026-12-12 | [Apply](<https://apply.workable.com/j/C15427DAE4>) |

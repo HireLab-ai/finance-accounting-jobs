@@ -10,7 +10,6 @@ Snapshot: 2026-12-22T19:07:21.262Z.
 | Celsius | Accounting Internship | Boca Raton, FL, US | onsite | 2026-12-21 | [Apply](<https://apply.workable.com/j/F8951EC325>) |
 | Digital Control Inc&#46; | Accounting Intern | Kent, WA, US | onsite | 2026-12-19 | [Apply](<https://apply.workable.com/j/0E21848D61>) |
 | Fuse Energy | Finance Intern | London, England, GB | onsite | 2026-12-18 | [Apply](<https://apply.workable.com/j/6DB55A57F2>) |
-| Novo Holdings | Investment Intern with Novo Holdings Asia &#40;Based in Mumbai, India&#41; | Mumbai, MH, IN | onsite | 2026-12-17 | [Apply](<https://apply.workable.com/j/7C8FDE6AE8>) |
 | Premium Merchant Funding | Part-Time Finance Intern - Fresh Meadows, Queens | Flushing, NY, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/46C731A4A8>) |
 | OLI Systems | Finance Summer Intern | Parsippany, NJ, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/159424EEC1>) |
 | Evolv Technologies Inc&#46; | Accounting Intern &#40;Summer '27&#41; | Waltham, MA, US | onsite | 2026-12-16 | [Apply](<https://apply.workable.com/j/238B72EFD8>) |
